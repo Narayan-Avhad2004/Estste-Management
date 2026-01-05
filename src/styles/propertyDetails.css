@@ -1,0 +1,100 @@
+/* SECTION */
+.property-details-section {
+  background: #020617;
+  padding: 60px 0;
+}
+
+/* MAIN CONTAINER */
+.property-details-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  gap: 60px;
+  padding: 0 40px;
+  color: #e5e7eb;
+}
+
+/* LEFT IMAGE SECTION */
+.property-images {
+  width: 50%;
+}
+
+.main-image {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.thumbnail-row {
+  display: flex;
+  gap: 14px;
+  margin-top: 15px;
+}
+
+.thumbnail-row img {
+  width: 30%;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 12px;
+  cursor: pointer;
+  opacity: 0.8;
+  transition: 0.2s;
+}
+
+.thumbnail-row img:hover,
+.thumbnail-row img.active {
+  opacity: 1;
+  outline: 2px solid #38bdf8;
+}
+
+/* RIGHT INFO SECTION */
+.property-info {
+  width: 50%;
+
+  /* CENTER CONTENT IN MIDDLE */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;   /* vertical center */
+  align-items: flex-start;   /* keep text left aligned */
+
+  padding-left: 20px;
+}
+
+
+.property-info h1 {
+  font-size: 36px;
+  color: #38bdf8;
+  margin-bottom: 8px;
+}
+
+.location {
+  font-size: 16px;
+  opacity: 0.85;
+}
+
+.price {
+  font-size: 28px;
+  color: #22c55e;
+  margin: 15px 0;
+  font-weight: 600;
+}
+
+.description {
+  line-height: 1.7;
+  margin-bottom: 20px;
+  opacity: 0.9;
+}
+
+/* FEATURES */
+.features {
+  list-style: none;
+  padding: 0;
+}
+
+.features li {
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+/* SPACE BEFORE CONTACT */

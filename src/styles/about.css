@@ -1,0 +1,68 @@
+.about-only-container {
+  min-height: calc(100vh - 230px); /* navbar height */
+  display: flex;
+  justify-content: center;   /* horizontal center */
+  align-items: center;       /* vertical center */
+  background: #f5f7fa;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Contact Card */
+.contact-card {
+  width: 340px;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 30px;
+  text-align: center;
+
+  /* ❌ NO LEFT / RIGHT OFFSET */
+  margin: 0;
+
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 22px 50px rgba(0, 0, 0, 0.2);
+}
+
+/* Avatar */
+.contact-avatar {
+  width: 95px;
+  height: 95px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 42px;
+  color: white;
+  margin: 0 auto 18px;
+}
+
+/* Name & Role */
+.contact-name {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.contact-role {
+  font-size: 15px;
+  color: #009688;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+/* Info */
+.contact-info {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.contact-info span {
+  font-weight: 600;
+  color: #333;
+}

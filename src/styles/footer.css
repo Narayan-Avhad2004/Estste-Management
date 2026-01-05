@@ -1,0 +1,44 @@
+.scroll-footer {
+  width: 100%;
+  background: #020617;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 0;
+  margin-top: 60px;
+}
+
+.footer-card {
+  text-align: center;
+  color: #e5e7eb;
+}
+
+.footer-card h3 {
+  margin: 0;
+  font-size: 22px;
+  color: #38bdf8;
+}
+
+.role {
+  margin: 6px 0 14px;
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+.footer-icons {
+  display: flex;
+  gap: 22px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.footer-icons span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.footer-icons svg {
+  color: #38bdf8;
+}
