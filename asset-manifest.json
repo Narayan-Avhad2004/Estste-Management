@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Estse-Management/static/css/main.3d91d378.css",
+    "main.js": "/Estse-Management/static/js/main.e190201d.js",
+    "index.html": "/Estse-Management/index.html",
+    "main.3d91d378.css.map": "/Estse-Management/static/css/main.3d91d378.css.map",
+    "main.e190201d.js.map": "/Estse-Management/static/js/main.e190201d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3d91d378.css",
+    "static/js/main.e190201d.js"
+  ]
+}
